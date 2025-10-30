@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Amfidexos - Juego de plataformeo 2D con control dual de personajes. Supera 10 niveles únicos con ambas manos.">
+    <link rel="icon" href="fotos/logo2.ico">
+    <title>Amfidexos - Juego de Plataformeo 2D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="body" id="top">
+    
+    <header class="main-header">
+        <div class="header-content">
+            <h1 id="titulo">AMFIDEXOS</h1>
+        </div>
+        
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="#introduction">De qué Trata</a></li>
+                <li><a href="#motivation">Por qué Empezamos</a></li>
+                <li><a href="#process">Proceso General</a></li> 
+                <li><a href="#niveles">Creación de Niveles</a></li>
+                <li><a href="#programadores">Programadores</a></li>
+                <li><a href="#musica">Música</a></li>
+                <li><a href="#errors">Errores Generales</a></li>
+                <li><a href="#err-prog">Errores de Programación</a></li>
+                <li><a href="#descarga">demo y descarga</a></li>
+                <li><a href="#credits">Créditos</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="content-container"> 
+
+        <article class="introduction" id="introduction">
+            <h2>¿De qué trata?</h2>
+            <p>Ellie y Roxy son amigas de la infancia, se conocen desde los 4 años y siempre fueron a la misma escuela. <br> Un dia ellas estaban en la escuela jugando en educacion fisica, les pidieron que busquen colchonetas y cuando estaban agarrando las colchonetas es suelo se derrumbo, entonces cayeron a un subterraneo. <br> Ahora tienen que lograr escapar superando los obstaculos y trampas que hay por el camino para poder volver a casa las dos juntas.
+            </p>
+            <div class="galeria-muestra">
+                <img class="img-muestra" src="fotos/level1.jpg" alt="Captura del nivel 1 de Amfidexos mostrando los dos personajes" width="300" height="200"> 
+                <img class="img-muestra" src="fotos/level2.jpg" alt="Captura del nivel 2 con obstáculos y plataformas" width="300" height="200">
+                <img class="img-muestra" src="fotos/level3.jpeg" alt="Captura del nivel 3 con mecánicas avanzadas" width="300" height="200">
+            </div>
+            
+            <p>Amfidexos es un juego de plataformeo 2D de un solo jugador pero
+                con dos personajes, controlados con ambas manos (al mismo tiempo),
+                en el cual hay que llegar a una puerta luego de pasar por obstáculos con
+                un tiempo límite. El juego consta de 10 niveles, ambientados en una
+                torre o en un lugar subterráneo, cada nivel diferente al anterior y cada vez más difícil,
+                agregándole mecánicas nuevas. (GOTY OF THE YEAR)
+            </p>
+        </article>
+
+        <article class="motivation" id="motivation">
+            <h2>Por qué empezamos esto</h2>
+            <p>Este proyecto
+                fue pensado después de varias ideas de qué presentar en esta Expotec.
+                Decidimos hacer un juego de plataformeo porque es algo que queríamos hacer desde que
+                entramos a la técnica y ahora tenemos la oportunidad de que lo vea más
+                gente.
+            </p>
+        </article>
+
+        <section class="process-summary" id="process">
+            <h2>Cómo fue el proceso</h2>
+            <p>Empezamos dividiéndonos en varios departamentos (sprites, música,
+                creación de niveles, programadores y esta página fue una idea voluntaria):
+            </p>
+        </section>
+
+        <article class="process-detail creation-niveles" id="niveles">
+            <h2>Creación de niveles</h2>
+            <div class="content-float-container">
+                <img class="imagen" src="fotos/nivelboceto.jpg" alt="Boceto en papel de uno de los niveles del juego" width="400" height="300" loading="lazy">
+                <p>Al principio fue con lápiz y papel (después se pasaron a Godot). La idea
+                    de los niveles siempre fue la misma: tener a los personajes separados por
+                    una columna o un piso, de ahí salió que arriba de la columna o al final
+                    del piso haya una puerta a la que al entrar se pase al siguiente nivel.
+                    Los primeros niveles comenzaron siendo más simétricos para que sean más
+                    fáciles y gradualmente se fue rompiendo la simetría para más dificultad.
+                    La idea era ir subiendo la dificultad de a poco agregándole trampas o
+                    mecánicas nuevas.
+                </p>
+            </div>
+        </article>
+
+        <article class="process-detail programmers" id="programadores">
+            <h2>Programadores</h2>
+            <div class="content-float-container">
+                <img class="imagen" src="fotos/programa.jpeg" alt="Captura de pantalla del editor Godot mostrando el código del juego" width="400" height="300" loading="lazy">
+                <p>Al principio no sabía usar Godot, aprendí sobre la marcha. Fue un lío al principio
+                    pero cuando me acostumbré ya empezaban a salir las cosas. Mi parte del trabajo
+                    constaba de ver los niveles en papel que hizo el departamento de creación de niveles
+                    y pasarlo a Godot, buscar sprites de pinchos, trampolines, etc. Crear la hitbox de
+                    los personajes y de todos los niveles. Por lo que empecé fue haciendo los personajes
+                    y los objetos (como las trampas),
+                    que me costó bastante porque en ese punto recién estaba aprendiendo a usarlo. Luego
+                    seguí por interpretar los niveles y ver cómo los pasaba a Godot (tuve que cambiar
+                    algunos niveles),
+                    posicionar los pinchos y demás cosas y por último crear la hitbox o la colisión de los
+                    niveles.
+                    Otro de los programadores se encargó de la mayoría de los scripts, ajustó las colisiones,
+                    cambió algunas partes de los niveles por partes más eficientes, hizo un contador que si
+                    llega a 0 se reinicia el nivel, una puerta que al pasarla te lleva al siguiente nivel,
+                    todas las animaciones del juego y puso la música en el juego.
+                </p> 
+            </div>
+        </article>
+        
+        <article class="process-detail music" id="musica">
+            <h2>Departamento de música</h2>
+            <p>Uno de los integrantes tenía FL Studio, así que ahí fue donde hicimos toda la música.
+                Fue complicado de hacer ya que ninguno sabía de teoría musical y fue ir probando qué
+                sonaba bien e ir aprendiendo un poco en el proceso de creación de la música. Tomaron
+                inspiración de varios juegos como Celeste, Shovel Knight y otros con música en 8-bit.
+            </p>
+        </article>
+
+        <article class="errors general-errors" id="errors">
+            <h2>Errores que tuvimos</h2>
+            <p>Crear el departamento de música fue un desastre. Tardó muchísimo en
+                hacer los temas, no sabían nada de teoría musical y llegaron muy jugados
+                con el tiempo, pero llegaron a tiempo.
+            </p>
+        </article>
+
+        <article class="errors programming-errors" id="err-prog">
+            <h2>Errores de programación</h2>
+            <p>Primero perdimos 2 veces el nivel uno, una vez el nivel 2 y una vez casi todos los niveles
+                (del nivel 1 al 4 aproximadamente)
+                porque uno de los programadores recién estaba empezando a usar Godot y no sabía mucho,
+                pero lo solucionó todo y entregó los niveles a tiempo.
+                Otros errores que tuvo otro de los programadores fue el cómo conectar los nodos a los scripts
+                porque se hace un lío. La solución que encontró fue practicar, buscarle la vuelta y familiarizarse
+                más con Godot. Otro de los errores fue con los pinchos: si morías con los dos personajes al mismo
+                tiempo o morías cuando se acababa el tiempo, el juego se cerraba. La solución que encontró fue agregar
+                otro script y ajustar variables para que cuando muera se reinicie el nivel instantáneamente.
+            </p>
+        </article>
+        <article id="descarga">
+            <h2>demo del juego y descarga</h2>
+            <p>aca estaria el video del juego y su gameplay con una breve descripcion</p>
+
+            
+        </article>
+        <article class="creditos" id="credits">
+            <h2>Créditos</h2>
+            <section class="creditos-section">
+                <img class="img" src="fotos/grupo.jpeg" alt="Foto grupal del equipo de desarrollo de Amfidexos" width="300" height="400" loading="lazy">
+                <div class="credit-list-container">
+                    <ul class="github-list">
+                        <li>
+                            <a href="https://github.com/pumputis777" target="_blank" rel="noopener" class="credit-link">
+                                <span class="dev-name">Pumputis Facundo</span>
+                                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/fonsequin" target="_blank" rel="noopener" class="credit-link">
+                                <span class="dev-name">Gonzalo Fonseca</span>
+                                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/aitor-Byte" target="_blank" rel="noopener" class="credit-link">
+                                <span class="dev-name">Aitor Ochoa</span>
+                                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/maxidoom" target="_blank" rel="noopener" class="credit-link">
+                                <span class="dev-name">Bianco Máximo</span>
+                                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/susering" target="_blank" rel="noopener" class="credit-link">
+                                <span class="dev-name">Joaquín Cejas</span>
+                                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kixomg" target="_blank" rel="noopener" class="credit-link">
+                                <span class="dev-name">Ciro Marchiori</span>
+                                <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <img class="img2" src="fotos/grupo2.jpg" alt="Segunda foto grupal del equipo" width="300" height="400" loading="lazy">
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#top">Ir al comienzo</a>
+            <a class="contact" href="mailto:facundopumputis@gmail.com">Contáctame aquí</a>
+        </div>
+        <p class="copyright">Copyright © 2025 Amfidexos</p>
+    </footer>
+
+    <!-- Lightbox para imágenes -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <img src="" alt="" id="lightbox-img">
+    </div>
+
+    <script>
+        // Ajuste automático del scroll offset basado en la altura real del header
+        function updateScrollOffset() {
+            const header = document.querySelector('.main-header');
+            if (header) {
+                const headerHeight = header.offsetHeight;
+                const offset = headerHeight + 20; // 20px de margen extra
+                
+                // Aplicar el offset calculado
+                document.documentElement.style.scrollPaddingTop = offset + 'px';
+                
+                // Aplicar a todas las secciones con ID
+                const sections = document.querySelectorAll('main article[id], main section[id]');
+                sections.forEach(section => {
+                    section.style.scrollMarginTop = offset + 'px';
+                });
+            }
+        }
+        
+        // Ejecutar al cargar la página
+        updateScrollOffset();
+        
+        // Recalcular si cambia el tamaño de la ventana
+        window.addEventListener('resize', updateScrollOffset);
+
+        // ========== LIGHTBOX PARA IMÁGENES ==========
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxClose = document.getElementById('lightbox-close');
+        
+        // Seleccionar todas las imágenes clickeables
+        const clickableImages = document.querySelectorAll('.img-muestra, .imagen, .img, .img2');
+        
+        // Agregar evento click a cada imagen
+        clickableImages.forEach(img => {
+            img.addEventListener('click', function() {
+                lightbox.classList.add('active');
+                lightboxImg.src = this.src;
+                lightboxImg.alt = this.alt;
+                document.body.style.overflow = 'hidden'; // Prevenir scroll
+            });
+        });
+        
+        // Cerrar lightbox al hacer click en la X
+        lightboxClose.addEventListener('click', closeLightbox);
+        
+        // Cerrar lightbox al hacer click en el fondo
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+        
+        // Cerrar lightbox con la tecla ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                closeLightbox();
+            }
+        });
+        
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = ''; // Restaurar scroll
+        }
+    </script>
+
+</body>
+
+</html>

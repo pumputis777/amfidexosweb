@@ -1,0 +1,557 @@
+/* =============================================
+    VARIABLES CSS (Colores y valores reutilizables)
+   ============================================= */
+:root {
+    --color-bg-light: #eee;
+    --color-bg-white: #fff;
+    --color-bg-header: #fafafa;
+    --color-bg-dark: #2a2a2a;
+    --color-bg-footer: #2a2a2a;
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    --color-text-muted: #666;
+    --color-border-light: #ddd;
+    --color-accent: #444;
+    --color-accent-hover: #666;
+
+    --color-title-underline: #4169E1;
+    
+    --radius-small: 0.25rem;
+    --radius-medium: 0.5rem;
+    --radius-large: 0.75rem;
+    
+    --transition-fast: 0.3s ease;
+    --transition-medium: 0.5s ease;
+    
+    --max-width-content: 1100px;
+    --header-height: 7.5rem;
+}
+
+/* =============================================
+    ESTRUCTURA GENERAL
+   ============================================= */
+.body {
+    background-color: var(--color-bg-light);
+    max-width: var(--max-width-content);
+    margin: 0.5rem auto;
+    padding: 0 2rem;
+}
+
+/* Solución para scroll suave en toda la página */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 10rem; /* Valor por defecto, será sobrescrito por JS */
+}
+
+.main-header {
+    background-color: var(--color-bg-header);
+    margin-bottom: 1rem;
+    padding-top: 1rem;
+    /* border-radius: var(--radius-large); */
+    border-bottom-left-radius: 10%;
+    border-bottom-right-radius: 10%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    overflow: hidden; /* Para que la navbar respete los bordes redondeados */
+}
+
+main.content-container {
+    padding: 0;
+}
+
+/* =============================================
+    TÍTULO (H1)
+   ============================================= */
+.header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-content h1 {
+    text-align: center;
+    /* padding-bottom: 1rem; */
+    margin: 0 auto;
+    display: block;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 2.5rem;
+    line-height: 1.5;
+    color: var(--color-text-dark);
+}
+
+/* =============================================
+    NAVEGACIÓN
+   ============================================= */
+.main-nav {
+    background-color: var(--color-bg-dark);
+    padding: 1rem 0;
+    border-bottom-left-radius: var(--radius-large);
+    border-bottom-right-radius: var(--radius-large);
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.5rem;
+    max-width: 100%;
+    padding: 0 1rem;
+}
+
+.nav-list li {
+    display: flex;
+}
+
+.main-nav a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    display: block;
+    width: 100%;
+    text-align: center;
+    transition: all var(--transition-fast);
+    border-radius: var(--radius-small);
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    outline: none;
+}
+
+/* =============================================
+    ARTÍCULOS (Cajas de Contenido)
+   ============================================= */
+main article,
+main section {
+    transition: all var(--transition-fast);
+    background-color: var(--color-bg-white);
+    margin: 2rem 0;
+    border-radius: var(--radius-large);
+    box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--color-border-light);
+    padding: 1.5rem;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+/* Ajuste extra para targets de navegación */
+main article[id],
+main section[id] {
+    scroll-margin-top: 10rem; /* Valor por defecto, será sobrescrito por JS */
+}
+
+main article:hover,
+main section:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+    border-color: var(--color-text-dark);
+}
+
+/* =============================================
+    TÍTULOS Y TIPOGRAFÍA
+   ============================================= */
+main article h2,
+main section h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.5rem;
+    color: var(--color-text-dark);
+    border-bottom: 3px solid var(--color-title-underline);  /* ← CAMBIA AQUÍ */
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    margin-top: 0;
+}
+
+main article p,
+main section p {
+    margin: 0.5rem 0;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.6;
+}
+
+/* =============================================
+    GALERÍA SUPERIOR
+   ============================================= */
+.galeria-muestra {
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+    padding: 1rem;
+    box-sizing: border-box;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.img-muestra {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: var(--radius-medium);
+    box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.15);
+    transition: transform var(--transition-fast);
+    cursor: pointer;
+}
+
+.img-muestra:hover {
+    transform: scale(1.05);
+}
+
+/* =============================================
+    CONTENEDOR FLOTANTE E IMÁGENES
+   ============================================= */
+.content-float-container {
+    display: flow-root; /* Mejor que clearfix */
+}
+
+.imagen {
+    border-radius: var(--radius-medium);
+    float: right;
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    margin: 0.5rem 0 1rem 1.5rem;
+    box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+}
+
+.imagen:hover {
+    transform: scale(1.02);
+}
+
+/* =============================================
+    LIGHTBOX PARA IMÁGENES
+   ============================================= */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    animation: fadeIn 0.3s ease;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: var(--radius-medium);
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+    animation: zoomIn 0.3s ease;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 3rem;
+    color: var(--color-text-light);
+    cursor: pointer;
+    font-weight: 300;
+    transition: transform var(--transition-fast);
+    line-height: 1;
+    font-family: Arial, sans-serif;
+}
+
+.lightbox-close:hover {
+    transform: scale(1.2) rotate(90deg);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* =============================================
+    SECCIÓN DE CRÉDITOS
+   ============================================= */
+.creditos {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.creditos-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    gap: 2rem;
+}
+
+.img,
+.img2 {
+    border-radius: var(--radius-medium);
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin: 0 1rem;
+    box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+}
+
+.img:hover,
+.img2:hover {
+    transform: scale(1.02);
+}
+
+.credit-list-container {
+    flex-grow: 1;
+    max-width: 400px;
+}
+
+.github-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.github-list li {
+    margin-bottom: 0.75rem;
+}
+
+.credit-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1rem;
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: var(--radius-medium);
+    transition: all var(--transition-fast);
+    border: 2px solid transparent;
+    color: var(--color-text-dark);
+}
+
+.credit-link:hover,
+.credit-link:focus {
+    background-color: var(--color-text-dark);
+    color: var(--color-text-light);
+    border-color: var(--color-text-dark);
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.dev-name {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.github-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.credit-link:hover .github-icon {
+    transform: scale(1.2) rotate(360deg);
+}
+
+/* =============================================
+    FOOTER
+   ============================================= */
+footer {
+    background-color: var(--color-bg-footer);
+    color: var(--color-text-light);
+    border-radius: var(--radius-medium);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    padding: 3rem;
+    border-top-left-radius: var(--radius-medium);
+    border-top-right-radius: var(--radius-medium);
+}
+
+.copyright {
+    margin: 0;
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 1rem;
+    border-bottom-left-radius: var(--radius-medium);
+    border-bottom-right-radius: var(--radius-medium);
+}
+
+/* =============================================
+    ENLACES
+   ============================================= */
+footer a {
+    transition: color var(--transition-fast);
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+footer a:hover,
+footer a:focus {
+    color: var(--color-text-muted);
+    text-decoration: underline;
+}
+
+main article a,
+main section a {
+    transition: color var(--transition-medium);
+    color: var(--color-text-dark);
+    text-decoration: underline;
+    font-weight: 600;
+    text-decoration-color: rgba(0, 0, 0, 0.3);
+}
+
+main article a:hover,
+main section a:hover,
+main article a:focus,
+main section a:focus {
+    color: var(--color-text-muted);
+    text-decoration-color: var(--color-text-muted);
+}
+
+/* =============================================
+    MEDIA QUERIES - RESPONSIVE DESIGN
+   ============================================= */
+@media (max-width: 768px) {
+    /* Los valores serán calculados automáticamente por JavaScript */
+    html {
+        scroll-padding-top: 15rem; /* Valor por defecto para móviles */
+    }
+    
+    main article[id],
+    main section[id] {
+        scroll-margin-top: 15rem; /* Valor por defecto para móviles */
+    }
+    
+    /* Ajustes del body para móviles */
+    .body {
+        padding: 0 1rem;
+    }
+    
+    /* Título más pequeño en móviles */
+    .header-content h1 {
+        font-size: 1.5rem;
+        line-height: 1.3;
+    }
+    
+    /* Navegación optimizada para móviles */
+    .nav-list {
+        grid-template-columns: 1fr 1fr; /* 2 columnas en móvil */
+        gap: 0.75rem;
+        padding: 0 0.75rem;
+    }
+    
+    .main-nav a {
+        font-size: 0.85rem;
+        padding: 0.65rem 0.5rem;
+    }
+    
+    /* Imágenes flotantes pasan a bloque completo */
+    .imagen {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 1rem 0;
+    }
+    
+    /* Galería en columna */
+    .galeria-muestra {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .img-muestra {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    /* Créditos en columna */
+    .creditos-section {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 1rem 0;
+        width: 100%;
+        align-items: center;
+    }
+    
+    .img,
+    .img2 {
+        width: 90%;
+        max-width: 90%;
+        margin: 0;
+        flex-shrink: 1;
+    }
+    
+    .credit-list-container {
+        width: 90%;
+        max-width: none;
+        text-align: center;
+    }
+    
+    .github-list {
+        text-align: center;
+    }
+    
+    .github-list li {
+        text-align: center;
+        margin-bottom: 0.75rem;
+    }
+    
+    .credit-link {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+    
+    .github-icon {
+        width: 28px;
+        height: 28px;
+    }
+    
+    /* Footer más compacto */
+    .footer-links {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+}
+
+/* Tablets y pantallas medianas */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .header-content h1 {
+        font-size: 2rem;
+    }
+    
+    .imagen {
+        width: 300px;
+    }
+}
